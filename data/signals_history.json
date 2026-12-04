@@ -199107,40 +199107,6 @@
       "date": "04/12/2026",
       "all_signals": [
         {
-          "symbol": "BAF",
-          "status": "VALID_BUY",
-          "signal_type": "valid",
-          "score": 83,
-          "buy_score": 5,
-          "sell_score": 0,
-          "luc_mach_buy": true,
-          "luc_mach_sell": false,
-          "diep_filter": true,
-          "min_volume": 20000,
-          "threshold": 3,
-          "tplus_buy": false,
-          "tplus_sell": false,
-          "tplus_state": 1,
-          "vudd_buy_periods": [
-            13,
-            20,
-            35,
-            55,
-            65
-          ],
-          "vudd_sell_periods": [],
-          "strategies": [
-            "luc_mach_buy",
-            "vudd13_buy",
-            "vudd20_buy",
-            "vudd35_buy",
-            "vudd55_buy",
-            "vudd65_buy"
-          ],
-          "last_price": 30900.0,
-          "last_volume": 735400.0
-        },
-        {
           "symbol": "DGW",
           "status": "VALID_BUY",
           "signal_type": "valid",
@@ -199673,33 +199639,6 @@
           ],
           "last_price": 6100.0,
           "last_volume": 426000.0
-        },
-        {
-          "symbol": "LSS",
-          "status": "WATCHLIST",
-          "signal_type": "watch",
-          "score": 33,
-          "buy_score": 2,
-          "sell_score": 0,
-          "luc_mach_buy": false,
-          "luc_mach_sell": false,
-          "diep_filter": true,
-          "min_volume": 20000,
-          "threshold": 3,
-          "tplus_buy": false,
-          "tplus_sell": false,
-          "tplus_state": 0,
-          "vudd_buy_periods": [
-            35,
-            55
-          ],
-          "vudd_sell_periods": [],
-          "strategies": [
-            "vudd35_buy",
-            "vudd55_buy"
-          ],
-          "last_price": 7490.0,
-          "last_volume": 23000.0
         },
         {
           "symbol": "MCH",
@@ -200252,6 +200191,29 @@
     "mama_positional": {
       "date": "04/12/2026",
       "all_signals": [
+        {
+          "symbol": "BAF",
+          "status": "BUY",
+          "signal_type": "mama_positional_buy",
+          "score": 100,
+          "mama_buy": true,
+          "mama_sell": false,
+          "mama": 30794.4,
+          "fama": 30784.92,
+          "period": 16.57,
+          "alpha": 0.05,
+          "buy_setup_value": 31000.0,
+          "sell_setup_value": 30400.0,
+          "bprice": 31050.0,
+          "sprice": 31200.0,
+          "buy_price": 31050.0,
+          "sell_price": null,
+          "last_price": 31050.0,
+          "last_volume": 1134200.0,
+          "strategies": [
+            "mama_positional_buy"
+          ]
+        },
         {
           "symbol": "NNC",
           "status": "SELL",
