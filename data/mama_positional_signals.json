@@ -1,6 +1,6 @@
 {
   "mode": "ehlers_mama_positional",
-  "generated_at": "2026-12-17T15:32:18.936689+07:00",
+  "generated_at": "2026-12-17T22:15:53.371798+07:00",
   "date": "17/12/2026",
   "fast_limit": 0.5,
   "slow_limit": 0.05,
@@ -8,11 +8,34 @@
   "min_volume": 20000,
   "min_history": 80,
   "total_symbols_analyzed": 668,
-  "total_signals": 1,
-  "buy_count": 1,
+  "total_signals": 2,
+  "buy_count": 2,
   "sell_count": 0,
   "skipped_missing_ohlc": 0,
   "buy": [
+    {
+      "symbol": "BVB",
+      "status": "BUY",
+      "signal_type": "mama_positional_buy",
+      "score": 100,
+      "mama_buy": true,
+      "mama_sell": false,
+      "mama": 10424.43,
+      "fama": 10404.05,
+      "period": 16.61,
+      "alpha": 0.05,
+      "buy_setup_value": 10650.0,
+      "sell_setup_value": 12500.0,
+      "bprice": 11200.0,
+      "sprice": 12350.0,
+      "buy_price": 11200.0,
+      "sell_price": null,
+      "last_price": 11200.0,
+      "last_volume": 6270800.0,
+      "strategies": [
+        "mama_positional_buy"
+      ]
+    },
     {
       "symbol": "SRA",
       "status": "BUY",
@@ -39,6 +62,29 @@
   ],
   "sell": [],
   "all_signals": [
+    {
+      "symbol": "BVB",
+      "status": "BUY",
+      "signal_type": "mama_positional_buy",
+      "score": 100,
+      "mama_buy": true,
+      "mama_sell": false,
+      "mama": 10424.43,
+      "fama": 10404.05,
+      "period": 16.61,
+      "alpha": 0.05,
+      "buy_setup_value": 10650.0,
+      "sell_setup_value": 12500.0,
+      "bprice": 11200.0,
+      "sprice": 12350.0,
+      "buy_price": 11200.0,
+      "sell_price": null,
+      "last_price": 11200.0,
+      "last_volume": 6270800.0,
+      "strategies": [
+        "mama_positional_buy"
+      ]
+    },
     {
       "symbol": "SRA",
       "status": "BUY",
@@ -563,7 +609,7 @@
       "last_volume": 662300.0,
       "mama": 1205.5751795635663,
       "fama": 1158.1358113497693,
-      "period": 29.507409148251632,
+      "period": 29.50740914825163,
       "alpha": 0.0864848630128977,
       "buysetup": false,
       "sellsetup": false,
@@ -685,7 +731,7 @@
       "last_date": "17/12/2026",
       "last_close": 5740.0,
       "last_volume": 71400.0,
-      "mama": 5635.028244867878,
+      "mama": 5635.028244867879,
       "fama": 5871.172503821505,
       "period": 42.73675548570852,
       "alpha": 0.05,
@@ -844,7 +890,7 @@
     },
     {
       "symbol": "AST",
-      "rows": 612,
+      "rows": 620,
       "columns": [
         "TradingDate",
         "Open",
@@ -855,9 +901,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 58000.0,
-      "last_volume": 400.0
+      "last_date": "17/12/2026",
+      "last_close": 56500.0,
+      "last_volume": 1500.0
     },
     {
       "symbol": "ATS",
@@ -938,7 +984,7 @@
     },
     {
       "symbol": "BAX",
-      "rows": 332,
+      "rows": 335,
       "columns": [
         "TradingDate",
         "Open",
@@ -949,9 +995,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 26800.0,
-      "last_volume": 1000.0
+      "last_date": "14/12/2026",
+      "last_close": 29000.0,
+      "last_volume": 1200.0
     },
     {
       "symbol": "BBC",
@@ -1067,7 +1113,7 @@
     },
     {
       "symbol": "BCM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -1078,12 +1124,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 32000.0,
-      "last_volume": 520500.0,
-      "mama": 34030.47198739508,
-      "fama": 35559.21850699289,
-      "period": 22.18434223977591,
+      "last_date": "17/12/2026",
+      "last_close": 31600.0,
+      "last_volume": 203400.0,
+      "mama": 32022.691013905292,
+      "fama": 33439.008106331035,
+      "period": 27.68816051050208,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -1179,7 +1225,7 @@
       "last_volume": 2523700.0,
       "mama": 24711.016547297797,
       "fama": 25728.304196555648,
-      "period": 28.569283483628205,
+      "period": 28.5692834836282,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -1370,7 +1416,7 @@
     },
     {
       "symbol": "BRC",
-      "rows": 582,
+      "rows": 586,
       "columns": [
         "TradingDate",
         "Open",
@@ -1380,8 +1426,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 11050.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "BSI",
@@ -1528,7 +1576,7 @@
     },
     {
       "symbol": "BVB",
-      "rows": 1593,
+      "rows": 1601,
       "columns": [
         "TradingDate",
         "Open",
@@ -1538,23 +1586,23 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 10600.0,
-      "last_volume": 645100.0,
-      "mama": 10417.604489254385,
-      "fama": 10392.004445285887,
-      "period": 15.231121533828123,
-      "alpha": 0.5,
-      "buysetup": true,
+      "reason": "buy_signal",
+      "last_date": "17/12/2026",
+      "last_close": 11200.0,
+      "last_volume": 6270800.0,
+      "mama": 10424.431661709987,
+      "fama": 10404.047794684842,
+      "period": 16.60854861940026,
+      "alpha": 0.05,
+      "buysetup": false,
       "sellsetup": false,
       "longa": true,
       "shrta": false,
-      "buy": false,
+      "buy": true,
       "sell": false,
       "buy_setup_value": 10650.0,
       "sell_setup_value": 12500.0,
-      "bprice": 12900.0,
+      "bprice": 11200.0,
       "sprice": 12350.0
     },
     {
@@ -1606,7 +1654,7 @@
       "last_volume": 195100.0,
       "mama": 23567.767320324965,
       "fama": 24515.569037020163,
-      "period": 21.98345642807373,
+      "period": 21.983456428073723,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -2143,7 +2191,7 @@
     },
     {
       "symbol": "CMG",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -2154,14 +2202,14 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 19850.0,
-      "last_volume": 1557200.0,
-      "mama": 18707.505741908484,
-      "fama": 18084.71920108422,
-      "period": 21.177605975552936,
+      "last_date": "17/12/2026",
+      "last_close": 22300.0,
+      "last_volume": 1975400.0,
+      "mama": 22146.52355410288,
+      "fama": 20612.94208780427,
+      "period": 24.186450746595355,
       "alpha": 0.5,
-      "buysetup": true,
+      "buysetup": false,
       "sellsetup": false,
       "longa": true,
       "shrta": false,
@@ -2169,7 +2217,7 @@
       "sell": false,
       "buy_setup_value": 20600.0,
       "sell_setup_value": 34100.0,
-      "bprice": 33682.0,
+      "bprice": 20800.0,
       "sprice": 33150.0
     },
     {
@@ -2205,7 +2253,7 @@
     },
     {
       "symbol": "CMV",
-      "rows": 352,
+      "rows": 358,
       "columns": [
         "TradingDate",
         "Open",
@@ -2215,8 +2263,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 8020.0,
+      "last_volume": 100.0
     },
     {
       "symbol": "CMX",
@@ -2398,7 +2448,7 @@
     },
     {
       "symbol": "CSM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -2409,12 +2459,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 10650.0,
-      "last_volume": 57100.0,
-      "mama": 11035.541102951023,
-      "fama": 11195.996805054649,
-      "period": 20.596408317068217,
+      "last_date": "17/12/2026",
+      "last_close": 9970.0,
+      "last_volume": 92900.0,
+      "mama": 10017.08271806524,
+      "fama": 10472.604504537388,
+      "period": 31.346978710197565,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -2523,7 +2573,7 @@
       "last_close": 67600.0,
       "last_volume": 219900.0,
       "mama": 67219.11550610943,
-      "fama": 67713.64938647389,
+      "fama": 67713.64938647387,
       "period": 22.505101663250827,
       "alpha": 0.05,
       "buysetup": false,
@@ -2632,7 +2682,7 @@
     },
     {
       "symbol": "CTP",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -2643,13 +2693,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 6100.0,
-      "last_volume": 23100.0,
-      "mama": 6355.215333721997,
-      "fama": 6585.452941872559,
-      "period": 19.96285663675888,
-      "alpha": 0.05,
+      "last_date": "17/12/2026",
+      "last_close": 6000.0,
+      "last_volume": 28600.0,
+      "mama": 5978.665906148434,
+      "fama": 6108.530663045075,
+      "period": 34.380046770568285,
+      "alpha": 0.5,
       "buysetup": false,
       "sellsetup": false,
       "longa": false,
@@ -2885,7 +2935,7 @@
     },
     {
       "symbol": "DBD",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -2896,13 +2946,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 42350.0,
-      "last_volume": 22000.0,
-      "mama": 42121.12236337773,
-      "fama": 42954.511464212424,
-      "period": 26.297751293173427,
-      "alpha": 0.05,
+      "last_date": "17/12/2026",
+      "last_close": 41450.0,
+      "last_volume": 46800.0,
+      "mama": 41509.37511393608,
+      "fama": 42165.7495252309,
+      "period": 21.650399553576012,
+      "alpha": 0.058125205816117784,
       "buysetup": false,
       "sellsetup": false,
       "longa": false,
@@ -2964,7 +3014,7 @@
     },
     {
       "symbol": "DCM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -2975,13 +3025,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 29600.0,
-      "last_volume": 671100.0,
-      "mama": 30112.503809661885,
-      "fama": 30477.50810150694,
-      "period": 29.170970341445948,
-      "alpha": 0.5,
+      "last_date": "17/12/2026",
+      "last_close": 28450.0,
+      "last_volume": 715900.0,
+      "mama": 29231.122564682257,
+      "fama": 29839.249062868992,
+      "period": 34.3132332432572,
+      "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
       "longa": false,
@@ -3154,7 +3204,7 @@
     },
     {
       "symbol": "DHP",
-      "rows": 321,
+      "rows": 324,
       "columns": [
         "TradingDate",
         "Open",
@@ -3164,8 +3214,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 11700.0,
+      "last_volume": 2700.0
     },
     {
       "symbol": "DHT",
@@ -3316,7 +3368,7 @@
     },
     {
       "symbol": "DNP",
-      "rows": 430,
+      "rows": 435,
       "columns": [
         "TradingDate",
         "Open",
@@ -3326,8 +3378,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 19800.0,
+      "last_volume": 1500.0
     },
     {
       "symbol": "DPG",
@@ -3566,7 +3620,38 @@
     },
     {
       "symbol": "DSH",
-      "rows": 374,
+      "rows": 382,
+      "columns": [
+        "TradingDate",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume"
+      ],
+      "has_ohlcv": true,
+      "reason": "no_confirmed_signal",
+      "last_date": "17/12/2026",
+      "last_close": 10250.0,
+      "last_volume": 20300.0,
+      "mama": 10346.209189145915,
+      "fama": 10528.69696218119,
+      "period": 16.210243753447912,
+      "alpha": 0.05,
+      "buysetup": false,
+      "sellsetup": false,
+      "longa": false,
+      "shrta": true,
+      "buy": false,
+      "sell": false,
+      "buy_setup_value": 12800.0,
+      "sell_setup_value": 15500.0,
+      "bprice": 13000.0,
+      "sprice": 15100.0
+    },
+    {
+      "symbol": "DSN",
+      "rows": 625,
       "columns": [
         "TradingDate",
         "Open",
@@ -3577,24 +3662,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 10500.0,
-      "last_volume": 17300.0
-    },
-    {
-      "symbol": "DSN",
-      "rows": 614,
-      "columns": [
-        "TradingDate",
-        "Open",
-        "High",
-        "Low",
-        "Close",
-        "Volume"
-      ],
-      "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "last_date": "17/12/2026",
+      "last_close": 36300.0,
+      "last_volume": 600.0
     },
     {
       "symbol": "DST",
@@ -3776,7 +3846,7 @@
     },
     {
       "symbol": "DVP",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -3787,9 +3857,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 74900.0,
-      "last_volume": 6500.0
+      "last_date": "17/12/2026",
+      "last_close": 74400.0,
+      "last_volume": 8400.0
     },
     {
       "symbol": "DXG",
@@ -3807,9 +3877,9 @@
       "last_date": "17/12/2026",
       "last_close": 10050.0,
       "last_volume": 4692500.0,
-      "mama": 10061.805604089654,
-      "fama": 10197.886864339785,
-      "period": 24.748801126083364,
+      "mama": 10061.805604089652,
+      "fama": 10197.886864339787,
+      "period": 24.748801126083375,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -4517,9 +4587,9 @@
       "last_date": "17/12/2026",
       "last_close": 11150.0,
       "last_volume": 63000.0,
-      "mama": 11185.194535556027,
-      "fama": 11176.439601691078,
-      "period": 25.626924668497423,
+      "mama": 11185.194535556024,
+      "fama": 11176.43960169108,
+      "period": 25.626924668497434,
       "alpha": 0.5,
       "buysetup": true,
       "sellsetup": false,
@@ -5406,7 +5476,7 @@
     },
     {
       "symbol": "HII",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -5417,13 +5487,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 7250.0,
-      "last_volume": 43000.0,
-      "mama": 7313.576496276416,
-      "fama": 7488.5522615835325,
-      "period": 26.206724172123874,
-      "alpha": 0.05,
+      "last_date": "17/12/2026",
+      "last_close": 7820.0,
+      "last_volume": 266900.0,
+      "mama": 7263.3529592527375,
+      "fama": 7357.780577694012,
+      "period": 25.791613670675225,
+      "alpha": 0.09893255602619695,
       "buysetup": false,
       "sellsetup": false,
       "longa": false,
@@ -5607,7 +5677,7 @@
     },
     {
       "symbol": "HPA",
-      "rows": 205,
+      "rows": 213,
       "columns": [
         "TradingDate",
         "Open",
@@ -5617,24 +5687,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 23800.0,
-      "last_volume": 29000.0,
-      "mama": 23755.325911864173,
-      "fama": 24287.66213375751,
-      "period": 22.556519374742724,
-      "alpha": 0.053464651209642645,
-      "buysetup": false,
-      "sellsetup": false,
-      "longa": false,
-      "shrta": true,
-      "buy": false,
-      "sell": false,
-      "buy_setup_value": 27500.0,
-      "sell_setup_value": 24445.02,
-      "bprice": 27850.0,
-      "sprice": 24050.0
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 23450.0,
+      "last_volume": 16800.0
     },
     {
       "symbol": "HPG",
@@ -6466,7 +6522,7 @@
     },
     {
       "symbol": "KBC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -6477,20 +6533,20 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
+      "last_date": "17/12/2026",
       "last_close": 26450.0,
-      "last_volume": 1576100.0,
-      "mama": 26071.023825586748,
-      "fama": 26224.034901416253,
-      "period": 15.729836597457615,
-      "alpha": 0.05,
+      "last_volume": 952600.0,
+      "mama": 26486.646812530096,
+      "fama": 26413.491707367168,
+      "period": 18.525576991517084,
+      "alpha": 0.5,
       "buysetup": false,
       "sellsetup": false,
-      "longa": false,
-      "shrta": true,
+      "longa": true,
+      "shrta": false,
       "buy": false,
       "sell": false,
-      "buy_setup_value": 27200.0,
+      "buy_setup_value": 27000.0,
       "sell_setup_value": 25800.0,
       "bprice": 34950.0,
       "sprice": 29500.0
@@ -6892,7 +6948,7 @@
     },
     {
       "symbol": "KTS",
-      "rows": 493,
+      "rows": 495,
       "columns": [
         "TradingDate",
         "Open",
@@ -6903,13 +6959,13 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 19400.0,
-      "last_volume": 2100.0
+      "last_date": "16/12/2026",
+      "last_close": 20400.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "LAF",
-      "rows": 581,
+      "rows": 588,
       "columns": [
         "TradingDate",
         "Open",
@@ -6919,24 +6975,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
       "last_close": 20000.0,
-      "last_volume": 21200.0,
-      "mama": 19327.17670302265,
-      "fama": 18868.087450307365,
-      "period": 14.455173901693312,
-      "alpha": 0.05,
-      "buysetup": false,
-      "sellsetup": false,
-      "longa": true,
-      "shrta": false,
-      "buy": false,
-      "sell": false,
-      "buy_setup_value": 18950.0,
-      "sell_setup_value": 19050.0,
-      "bprice": 20000.0,
-      "sprice": 17800.0
+      "last_volume": 900.0
     },
     {
       "symbol": "LAS",
@@ -7838,7 +7880,7 @@
     },
     {
       "symbol": "MWG",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -7849,12 +7891,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 68700.0,
-      "last_volume": 1947800.0,
-      "mama": 68614.63336158043,
-      "fama": 69836.23202945942,
-      "period": 22.859181702747307,
+      "last_date": "17/12/2026",
+      "last_close": 69600.0,
+      "last_volume": 1823200.0,
+      "mama": 69976.71737500494,
+      "fama": 70061.22145936864,
+      "period": 29.98456561069443,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -7946,7 +7988,7 @@
       "last_close": 53700.0,
       "last_volume": 1085800.0,
       "mama": 52140.615717323686,
-      "fama": 51073.521408362045,
+      "fama": 51073.52140836205,
       "period": 33.10070194023231,
       "alpha": 0.05,
       "buysetup": false,
@@ -8668,7 +8710,7 @@
       "last_volume": 1476300.0,
       "mama": 10328.277454441915,
       "fama": 10444.102976501421,
-      "period": 18.94790446518716,
+      "period": 18.94790446518715,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -10729,7 +10771,7 @@
       "last_volume": 22100.0,
       "mama": 65013.28812665252,
       "fama": 64899.33422729824,
-      "period": 21.640887459557973,
+      "period": 21.640887459557977,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -10808,7 +10850,7 @@
       "last_volume": 53200.0,
       "mama": 38320.93422718565,
       "fama": 38691.59308303676,
-      "period": 21.62816826143816,
+      "period": 21.628168261438148,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -11436,7 +11478,7 @@
     },
     {
       "symbol": "SLS",
-      "rows": 616,
+      "rows": 623,
       "columns": [
         "TradingDate",
         "Open",
@@ -11447,8 +11489,8 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 122000.0,
+      "last_date": "17/12/2026",
+      "last_close": 118100.0,
       "last_volume": 700.0
     },
     {
@@ -11668,7 +11710,7 @@
       "last_volume": 3980900.0,
       "mama": 14856.685663180244,
       "fama": 15067.26577757055,
-      "period": 15.528178145144084,
+      "period": 15.528178145144077,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -12337,7 +12379,7 @@
     },
     {
       "symbol": "TDC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -12347,10 +12389,24 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 5850.0,
-      "last_volume": 15100.0
+      "reason": "no_confirmed_signal",
+      "last_date": "17/12/2026",
+      "last_close": 5810.0,
+      "last_volume": 31100.0,
+      "mama": 5747.04455483547,
+      "fama": 5834.194989501343,
+      "period": 33.80262203822556,
+      "alpha": 0.05,
+      "buysetup": false,
+      "sellsetup": false,
+      "longa": false,
+      "shrta": true,
+      "buy": false,
+      "sell": false,
+      "buy_setup_value": 6990.0,
+      "sell_setup_value": 6010.0,
+      "bprice": 11000.0,
+      "sprice": 12150.0
     },
     {
       "symbol": "TDG",
@@ -12495,7 +12551,7 @@
     },
     {
       "symbol": "TDW",
-      "rows": 341,
+      "rows": 344,
       "columns": [
         "TradingDate",
         "Open",
@@ -12505,8 +12561,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 44000.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "TEG",
@@ -12623,7 +12681,7 @@
     },
     {
       "symbol": "THT",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -12634,20 +12692,20 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
+      "last_date": "17/12/2026",
       "last_close": 7200.0,
-      "last_volume": 213700.0,
-      "mama": 7123.086683724331,
-      "fama": 7207.7873104655455,
-      "period": 15.21755485163023,
-      "alpha": 0.5,
-      "buysetup": false,
-      "sellsetup": true,
-      "longa": false,
-      "shrta": true,
+      "last_volume": 29600.0,
+      "mama": 7247.165741545254,
+      "fama": 7245.921767841795,
+      "period": 15.605305522526901,
+      "alpha": 0.05,
+      "buysetup": true,
+      "sellsetup": false,
+      "longa": true,
+      "shrta": false,
       "buy": false,
       "sell": false,
-      "buy_setup_value": 8400.0,
+      "buy_setup_value": 7500.0,
       "sell_setup_value": 6500.0,
       "bprice": 7300.0,
       "sprice": 9100.0
@@ -13214,7 +13272,7 @@
     },
     {
       "symbol": "TRC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -13225,12 +13283,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 18350.0,
-      "last_volume": 169400.0,
-      "mama": 18306.732797146775,
-      "fama": 18854.357758322694,
-      "period": 22.53261097371768,
+      "last_date": "17/12/2026",
+      "last_close": 18950.0,
+      "last_volume": 280300.0,
+      "mama": 18937.202304631624,
+      "fama": 18943.34426923144,
+      "period": 24.051451895452654,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -13238,8 +13296,8 @@
       "shrta": true,
       "buy": false,
       "sell": false,
-      "buy_setup_value": 79700.0,
-      "sell_setup_value": 21675.0,
+      "buy_setup_value": 19500.0,
+      "sell_setup_value": 18600.0,
       "bprice": 83300.0,
       "sprice": 21450.0
     },
@@ -13485,7 +13543,7 @@
     },
     {
       "symbol": "TVB",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -13495,24 +13553,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 5590.0,
-      "last_volume": 29300.0,
-      "mama": 5467.918894171668,
-      "fama": 5604.403950415833,
-      "period": 17.99323798433849,
-      "alpha": 0.05,
-      "buysetup": false,
-      "sellsetup": false,
-      "longa": false,
-      "shrta": true,
-      "buy": false,
-      "sell": false,
-      "buy_setup_value": 7600.0,
-      "sell_setup_value": 7300.0,
-      "bprice": 7700.0,
-      "sprice": 7010.0
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 5400.0,
+      "last_volume": 6000.0
     },
     {
       "symbol": "TVC",
@@ -13598,7 +13642,7 @@
     },
     {
       "symbol": "TXM",
-      "rows": 576,
+      "rows": 581,
       "columns": [
         "TradingDate",
         "Open",
@@ -13609,9 +13653,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 3500.0,
-      "last_volume": 2300.0
+      "last_date": "17/12/2026",
+      "last_close": 4400.0,
+      "last_volume": 100.0
     },
     {
       "symbol": "TYA",
@@ -13856,7 +13900,7 @@
       "last_date": "17/12/2026",
       "last_close": 13450.0,
       "last_volume": 1297300.0,
-      "mama": 13620.710938258257,
+      "mama": 13620.710938258258,
       "fama": 13925.430592526827,
       "period": 30.61330063595948,
       "alpha": 0.05,
@@ -13873,7 +13917,7 @@
     },
     {
       "symbol": "VCI",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -13884,12 +13928,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 18200.0,
-      "last_volume": 3588100.0,
-      "mama": 18625.819668535736,
-      "fama": 18866.991012840135,
-      "period": 17.604621761692997,
+      "last_date": "17/12/2026",
+      "last_close": 17450.0,
+      "last_volume": 2679300.0,
+      "mama": 17941.448554349783,
+      "fama": 18309.635362639237,
+      "period": 20.397357452393635,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -14064,7 +14108,7 @@
       "last_close": 8600.0,
       "last_volume": 1735900.0,
       "mama": 8944.203248428379,
-      "fama": 9092.374538831416,
+      "fama": 9092.374538831415,
       "period": 17.7277387688313,
       "alpha": 0.05,
       "buysetup": false,
@@ -14220,7 +14264,7 @@
       "last_volume": 72800.0,
       "mama": 2248.8527083146423,
       "fama": 2332.0707601821405,
-      "period": 30.192089961428866,
+      "period": 30.19208996142887,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -14235,7 +14279,7 @@
     },
     {
       "symbol": "VHL",
-      "rows": 347,
+      "rows": 349,
       "columns": [
         "TradingDate",
         "Open",
@@ -14245,8 +14289,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 9200.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "VHM",
@@ -14266,7 +14312,7 @@
       "last_volume": 5023600.0,
       "mama": 55666.78713393474,
       "fama": 57406.90755812541,
-      "period": 28.010721321230378,
+      "period": 28.010721321230392,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -14328,7 +14374,7 @@
       "last_volume": 982400.0,
       "mama": 244376.45208670868,
       "fama": 242661.37160988364,
-      "period": 17.813830671847498,
+      "period": 17.8138306718475,
       "alpha": 0.05,
       "buysetup": false,
       "sellsetup": false,
@@ -15036,7 +15082,7 @@
     },
     {
       "symbol": "VRC",
-      "rows": 612,
+      "rows": 620,
       "columns": [
         "TradingDate",
         "Open",
@@ -15047,13 +15093,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_confirmed_signal",
-      "last_date": "07/12/2026",
-      "last_close": 7820.0,
-      "last_volume": 140200.0,
-      "mama": 9678.234962268702,
-      "fama": 10438.276980206107,
-      "period": 17.73443165462685,
-      "alpha": 0.06478182721379126,
+      "last_date": "17/12/2026",
+      "last_close": 9370.0,
+      "last_volume": 170400.0,
+      "mama": 8451.912756095162,
+      "fama": 9413.39268435005,
+      "period": 29.90198332197923,
+      "alpha": 0.07312699325914587,
       "buysetup": false,
       "sellsetup": false,
       "longa": false,
@@ -15433,7 +15479,7 @@
     },
     {
       "symbol": "WSS",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -15444,9 +15490,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 5500.0,
-      "last_volume": 3800.0
+      "last_date": "17/12/2026",
+      "last_close": 5700.0,
+      "last_volume": 700.0
     },
     {
       "symbol": "YBM",

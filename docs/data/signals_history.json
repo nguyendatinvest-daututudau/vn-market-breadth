@@ -204437,31 +204437,14 @@
     "date": "17/12/2026",
     "strategy": {
       "date": "17/12/2026",
-      "all_signals": [
-        {
-          "symbol": "BVB",
-          "composite_score": 61.2,
-          "base_score": 60.0,
-          "base_range_pct": 5.33,
-          "price_pos": 1.0,
-          "obv_mom5": 0.001,
-          "obv_mom10": 0.0106,
-          "obv_mom21": 0.0074,
-          "obv_score": 100.0,
-          "vol_gradient": 0.0194,
-          "grad_score": 5.8,
-          "price_near_high_pct": 0.0,
-          "last_price": 10600.0,
-          "last_volume": 645100.0
-        }
-      ]
+      "all_signals": []
     },
     "ensemble": {
       "date": "17/12/2026",
       "all_signals": [
         {
           "symbol": "DAH",
-          "total_score": 0.783,
+          "total_score": 0.782,
           "ma_crossover": 1,
           "pullback": 0,
           "breakout": 1,
@@ -204490,22 +204473,6 @@
           "roc20": -1.79,
           "last_price": 16450.0,
           "last_volume": 1325600.0
-        },
-        {
-          "symbol": "CMG",
-          "total_score": 0.528,
-          "ma_crossover": 0,
-          "pullback": 0,
-          "breakout": 1,
-          "momentum": 1,
-          "ma10": 17435.0,
-          "ma50": 18758.0,
-          "rsi14": 65.9,
-          "vol_ratio": 3.12,
-          "roc10": 22.53,
-          "roc20": 12.78,
-          "last_price": 19850.0,
-          "last_volume": 1557200.0
         },
         {
           "symbol": "CSV",
@@ -204572,8 +204539,24 @@
           "last_volume": 20837000.0
         },
         {
+          "symbol": "BVB",
+          "total_score": 0.506,
+          "ma_crossover": 1,
+          "pullback": 0,
+          "breakout": 1,
+          "momentum": 0,
+          "ma10": 10540.0,
+          "ma50": 10391.0,
+          "rsi14": 71.6,
+          "vol_ratio": 8.03,
+          "roc10": 6.67,
+          "roc20": 10.34,
+          "last_price": 11200.0,
+          "last_volume": 6270800.0
+        },
+        {
           "symbol": "DGC",
-          "total_score": 0.507,
+          "total_score": 0.506,
           "ma_crossover": 1,
           "pullback": 0,
           "breakout": 1,
@@ -204589,7 +204572,7 @@
         },
         {
           "symbol": "NVB",
-          "total_score": 0.507,
+          "total_score": 0.506,
           "ma_crossover": 1,
           "pullback": 0,
           "breakout": 1,
@@ -204605,7 +204588,7 @@
         },
         {
           "symbol": "ORS",
-          "total_score": 0.493,
+          "total_score": 0.494,
           "ma_crossover": 0,
           "pullback": 1,
           "breakout": 0,
@@ -204734,6 +204717,37 @@
           "last_volume": 1408100.0
         },
         {
+          "symbol": "BVB",
+          "status": "VALID_BUY",
+          "signal_type": "valid",
+          "score": 67,
+          "buy_score": 4,
+          "sell_score": 0,
+          "luc_mach_buy": true,
+          "luc_mach_sell": false,
+          "diep_filter": true,
+          "min_volume": 20000,
+          "threshold": 3,
+          "tplus_buy": true,
+          "tplus_sell": false,
+          "tplus_state": 1,
+          "vudd_buy_periods": [
+            13,
+            20,
+            35
+          ],
+          "vudd_sell_periods": [],
+          "strategies": [
+            "luc_mach_buy",
+            "tplus_buy",
+            "vudd13_buy",
+            "vudd20_buy",
+            "vudd35_buy"
+          ],
+          "last_price": 11200.0,
+          "last_volume": 6270800.0
+        },
+        {
           "symbol": "IJC",
           "status": "VALID_BUY",
           "signal_type": "valid",
@@ -204855,36 +204869,6 @@
           ],
           "last_price": 8160.0,
           "last_volume": 3479200.0
-        },
-        {
-          "symbol": "KBC",
-          "status": "VALID_BUY",
-          "signal_type": "valid",
-          "score": 50,
-          "buy_score": 3,
-          "sell_score": 0,
-          "luc_mach_buy": true,
-          "luc_mach_sell": false,
-          "diep_filter": true,
-          "min_volume": 20000,
-          "threshold": 3,
-          "tplus_buy": false,
-          "tplus_sell": false,
-          "tplus_state": 1,
-          "vudd_buy_periods": [
-            35,
-            55,
-            65
-          ],
-          "vudd_sell_periods": [],
-          "strategies": [
-            "luc_mach_buy",
-            "vudd35_buy",
-            "vudd55_buy",
-            "vudd65_buy"
-          ],
-          "last_price": 26450.0,
-          "last_volume": 1576100.0
         },
         {
           "symbol": "LAS",
@@ -205757,33 +205741,6 @@
           "last_volume": 108300.0
         },
         {
-          "symbol": "TRC",
-          "status": "WATCHLIST",
-          "signal_type": "watch",
-          "score": 33,
-          "buy_score": 2,
-          "sell_score": 0,
-          "luc_mach_buy": false,
-          "luc_mach_sell": false,
-          "diep_filter": true,
-          "min_volume": 20000,
-          "threshold": 3,
-          "tplus_buy": false,
-          "tplus_sell": false,
-          "tplus_state": 1,
-          "vudd_buy_periods": [
-            35,
-            65
-          ],
-          "vudd_sell_periods": [],
-          "strategies": [
-            "vudd35_buy",
-            "vudd65_buy"
-          ],
-          "last_price": 18350.0,
-          "last_volume": 169400.0
-        },
-        {
           "symbol": "VGP",
           "status": "WATCHLIST",
           "signal_type": "watch",
@@ -206072,6 +206029,36 @@
           "last_volume": 1231600.0
         },
         {
+          "symbol": "THT",
+          "status": "SELL_WARNING",
+          "signal_type": "sell_warning",
+          "score": 50,
+          "buy_score": 0,
+          "sell_score": 3,
+          "luc_mach_buy": false,
+          "luc_mach_sell": true,
+          "diep_filter": true,
+          "min_volume": 20000,
+          "threshold": 3,
+          "tplus_buy": false,
+          "tplus_sell": false,
+          "tplus_state": 1,
+          "vudd_buy_periods": [],
+          "vudd_sell_periods": [
+            13,
+            55,
+            65
+          ],
+          "strategies": [
+            "luc_mach_sell",
+            "vudd13_sell",
+            "vudd55_sell",
+            "vudd65_sell"
+          ],
+          "last_price": 7200.0,
+          "last_volume": 29600.0
+        },
+        {
           "symbol": "TTH",
           "status": "SELL_WARNING",
           "signal_type": "sell_warning",
@@ -206136,6 +206123,22 @@
     "khung4_tplus": {
       "date": "17/12/2026",
       "all_signals": [
+        {
+          "symbol": "BVB",
+          "status": "BUY",
+          "signal_type": "khung4_tplus_buy",
+          "score": 100,
+          "khung4_tplus_buy": true,
+          "khung4_tplus_sell": false,
+          "khung4_tplus_state": 1,
+          "khung4_tplus_d": 10100.0,
+          "buy_price": 11200.0,
+          "last_price": 11200.0,
+          "last_volume": 6270800.0,
+          "strategies": [
+            "khung4_tplus_buy"
+          ]
+        },
         {
           "symbol": "DXS",
           "status": "BUY",
@@ -206366,6 +206369,29 @@
       "date": "17/12/2026",
       "all_signals": [
         {
+          "symbol": "BVB",
+          "status": "BUY",
+          "signal_type": "mama_positional_buy",
+          "score": 100,
+          "mama_buy": true,
+          "mama_sell": false,
+          "mama": 10424.43,
+          "fama": 10404.05,
+          "period": 16.61,
+          "alpha": 0.05,
+          "buy_setup_value": 10650.0,
+          "sell_setup_value": 12500.0,
+          "bprice": 11200.0,
+          "sprice": 12350.0,
+          "buy_price": 11200.0,
+          "sell_price": null,
+          "last_price": 11200.0,
+          "last_volume": 6270800.0,
+          "strategies": [
+            "mama_positional_buy"
+          ]
+        },
+        {
           "symbol": "SRA",
           "status": "BUY",
           "signal_type": "mama_positional_buy",
@@ -206581,6 +206607,30 @@
           "last_sell_price": 890.0,
           "last_price": 940.0,
           "last_volume": 393800.0,
+          "strategies": [
+            "advanced_trailstop_buy"
+          ]
+        },
+        {
+          "symbol": "VRC",
+          "status": "BUY",
+          "signal_type": "advanced_trailstop_buy",
+          "score": 100,
+          "ats_buy": true,
+          "ats_sell": false,
+          "ats_cover": true,
+          "ats_short": false,
+          "ats_long": true,
+          "ats_shrt": false,
+          "bs": 8184.65,
+          "atr": 552.68,
+          "atrvalue": 1105.35,
+          "buy_price": 9370.0,
+          "sell_price": null,
+          "last_buy_price": 9370.0,
+          "last_sell_price": 9860.0,
+          "last_price": 9370.0,
+          "last_volume": 170400.0,
           "strategies": [
             "advanced_trailstop_buy"
           ]

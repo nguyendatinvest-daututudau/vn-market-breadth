@@ -1,6 +1,6 @@
 {
   "mode": "diep_advanced_trailstop",
-  "generated_at": "2026-12-17T15:32:44.437778+07:00",
+  "generated_at": "2026-12-17T22:16:35.709888+07:00",
   "date": "17/12/2026",
   "market_date": "17/12/2026",
   "freshness_reference_date": "17/12/2026",
@@ -9,11 +9,11 @@
   "min_volume": 20000,
   "min_history": 30,
   "total_symbols_analyzed": 678,
-  "total_signals": 18,
-  "buy_count": 12,
+  "total_signals": 19,
+  "buy_count": 13,
   "sell_count": 6,
   "skipped_missing_ohlc": 0,
-  "skipped_stale_quotes": 63,
+  "skipped_stale_quotes": 56,
   "buy": [
     {
       "symbol": "OGC",
@@ -203,6 +203,30 @@
       "last_sell_price": 890.0,
       "last_price": 940.0,
       "last_volume": 393800.0,
+      "strategies": [
+        "advanced_trailstop_buy"
+      ]
+    },
+    {
+      "symbol": "VRC",
+      "status": "BUY",
+      "signal_type": "advanced_trailstop_buy",
+      "score": 100,
+      "ats_buy": true,
+      "ats_sell": false,
+      "ats_cover": true,
+      "ats_short": false,
+      "ats_long": true,
+      "ats_shrt": false,
+      "bs": 8184.65,
+      "atr": 552.68,
+      "atrvalue": 1105.35,
+      "buy_price": 9370.0,
+      "sell_price": null,
+      "last_buy_price": 9370.0,
+      "last_sell_price": 9860.0,
+      "last_price": 9370.0,
+      "last_volume": 170400.0,
       "strategies": [
         "advanced_trailstop_buy"
       ]
@@ -639,6 +663,30 @@
       "last_sell_price": 890.0,
       "last_price": 940.0,
       "last_volume": 393800.0,
+      "strategies": [
+        "advanced_trailstop_buy"
+      ]
+    },
+    {
+      "symbol": "VRC",
+      "status": "BUY",
+      "signal_type": "advanced_trailstop_buy",
+      "score": 100,
+      "ats_buy": true,
+      "ats_sell": false,
+      "ats_cover": true,
+      "ats_short": false,
+      "ats_long": true,
+      "ats_shrt": false,
+      "bs": 8184.65,
+      "atr": 552.68,
+      "atrvalue": 1105.35,
+      "buy_price": 9370.0,
+      "sell_price": null,
+      "last_buy_price": 9370.0,
+      "last_sell_price": 9860.0,
+      "last_price": 9370.0,
+      "last_volume": 170400.0,
       "strategies": [
         "advanced_trailstop_buy"
       ]
@@ -1635,7 +1683,7 @@
     },
     {
       "symbol": "AST",
-      "rows": 612,
+      "rows": 620,
       "columns": [
         "TradingDate",
         "Open",
@@ -1646,9 +1694,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 58000.0,
-      "last_volume": 400.0
+      "last_date": "17/12/2026",
+      "last_close": 56500.0,
+      "last_volume": 1500.0
     },
     {
       "symbol": "ATS",
@@ -1726,7 +1774,7 @@
     },
     {
       "symbol": "BAX",
-      "rows": 332,
+      "rows": 335,
       "columns": [
         "TradingDate",
         "Open",
@@ -1737,9 +1785,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 26800.0,
-      "last_volume": 1000.0
+      "last_date": "14/12/2026",
+      "last_close": 29000.0,
+      "last_volume": 1200.0
     },
     {
       "symbol": "BBC",
@@ -1858,7 +1906,7 @@
     },
     {
       "symbol": "BCM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -1869,14 +1917,14 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 32000.0,
-      "last_volume": 520500.0,
-      "bs": 34927.75290540481,
-      "atr": 1063.8764527024014,
-      "atrvalue": 2127.7529054048027,
+      "last_date": "17/12/2026",
+      "last_close": 31600.0,
+      "last_volume": 203400.0,
+      "bs": 34448.96131825659,
+      "atr": 1072.6471931957753,
+      "atrvalue": 2145.2943863915507,
       "up_condition": false,
-      "down_condition": true,
+      "down_condition": false,
       "buy": false,
       "sell": false,
       "long": false,
@@ -2164,7 +2212,7 @@
     },
     {
       "symbol": "BRC",
-      "rows": 582,
+      "rows": 586,
       "columns": [
         "TradingDate",
         "Open",
@@ -2174,11 +2222,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "30/11/2026",
-      "last_close": 10800.0,
-      "last_volume": 700.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 11050.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "BSI",
@@ -2325,7 +2372,7 @@
     },
     {
       "symbol": "BVB",
-      "rows": 1593,
+      "rows": 1601,
       "columns": [
         "TradingDate",
         "Open",
@@ -2336,13 +2383,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 10600.0,
-      "last_volume": 645100.0,
+      "last_date": "17/12/2026",
+      "last_close": 11200.0,
+      "last_volume": 6270800.0,
       "bs": 10112.600066882822,
-      "atr": 193.69996655858947,
-      "atrvalue": 387.39993311717893,
-      "up_condition": true,
+      "atr": 283.00195670783296,
+      "atrvalue": 566.0039134156659,
+      "up_condition": false,
       "down_condition": false,
       "buy": false,
       "sell": false,
@@ -2919,7 +2966,7 @@
     },
     {
       "symbol": "CMG",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -2930,13 +2977,13 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 19850.0,
-      "last_volume": 1557200.0,
-      "bs": 17731.148831827777,
-      "atr": 934.4255840861123,
-      "atrvalue": 1868.8511681722246,
-      "up_condition": true,
+      "last_date": "17/12/2026",
+      "last_close": 22300.0,
+      "last_volume": 1975400.0,
+      "bs": 21109.53633190561,
+      "atr": 1388.7701434690257,
+      "atrvalue": 2777.5402869380514,
+      "up_condition": false,
       "down_condition": false,
       "buy": false,
       "sell": false,
@@ -2975,7 +3022,7 @@
     },
     {
       "symbol": "CMV",
-      "rows": 352,
+      "rows": 358,
       "columns": [
         "TradingDate",
         "Open",
@@ -2985,11 +3032,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "27/11/2026",
-      "last_close": 6810.0,
-      "last_volume": 600.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 8020.0,
+      "last_volume": 100.0
     },
     {
       "symbol": "CMX",
@@ -3162,7 +3208,7 @@
     },
     {
       "symbol": "CSM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -3173,14 +3219,14 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 10650.0,
-      "last_volume": 57100.0,
-      "bs": 11860.373111585111,
-      "atr": 455.1865557925562,
-      "atrvalue": 910.3731115851124,
+      "last_date": "17/12/2026",
+      "last_close": 9970.0,
+      "last_volume": 92900.0,
+      "bs": 10999.730759106333,
+      "atr": 491.18514448184266,
+      "atrvalue": 982.3702889636853,
       "up_condition": false,
-      "down_condition": true,
+      "down_condition": false,
       "buy": false,
       "sell": false,
       "long": false,
@@ -3375,7 +3421,7 @@
     },
     {
       "symbol": "CTP",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -3386,12 +3432,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 6100.0,
-      "last_volume": 23100.0,
+      "last_date": "17/12/2026",
+      "last_close": 6000.0,
+      "last_volume": 28600.0,
       "bs": 6805.605676476009,
-      "atr": 365.3245342156765,
-      "atrvalue": 730.649068431353,
+      "atr": 283.8526139690161,
+      "atrvalue": 567.7052279380322,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
@@ -3619,7 +3665,7 @@
     },
     {
       "symbol": "DBD",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -3630,12 +3676,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 42350.0,
-      "last_volume": 22000.0,
-      "bs": 44979.455379229956,
-      "atr": 1271.068475606902,
-      "atrvalue": 2542.136951213804,
+      "last_date": "17/12/2026",
+      "last_close": 41450.0,
+      "last_volume": 46800.0,
+      "bs": 43703.03706008671,
+      "atr": 1029.8730257514464,
+      "atrvalue": 2059.746051502893,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
@@ -3692,7 +3738,7 @@
     },
     {
       "symbol": "DCM",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -3703,14 +3749,14 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 29600.0,
-      "last_volume": 671100.0,
-      "bs": 31435.477185321026,
-      "atr": 692.7385926605132,
-      "atrvalue": 1385.4771853210264,
+      "last_date": "17/12/2026",
+      "last_close": 28450.0,
+      "last_volume": 715900.0,
+      "bs": 29803.865086471946,
+      "atr": 611.6239093162247,
+      "atrvalue": 1223.2478186324495,
       "up_condition": false,
-      "down_condition": true,
+      "down_condition": false,
       "buy": false,
       "sell": false,
       "long": false,
@@ -3873,7 +3919,7 @@
     },
     {
       "symbol": "DHP",
-      "rows": 321,
+      "rows": 324,
       "columns": [
         "TradingDate",
         "Open",
@@ -3883,11 +3929,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "12/11/2026",
-      "last_close": 10300.0,
-      "last_volume": 100.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 11700.0,
+      "last_volume": 2700.0
     },
     {
       "symbol": "DHT",
@@ -4032,7 +4077,7 @@
     },
     {
       "symbol": "DNP",
-      "rows": 430,
+      "rows": 435,
       "columns": [
         "TradingDate",
         "Open",
@@ -4042,11 +4087,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "04/12/2026",
-      "last_close": 19900.0,
-      "last_volume": 100.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 19800.0,
+      "last_volume": 1500.0
     },
     {
       "symbol": "DPG",
@@ -4270,7 +4314,35 @@
     },
     {
       "symbol": "DSH",
-      "rows": 374,
+      "rows": 382,
+      "columns": [
+        "TradingDate",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume"
+      ],
+      "has_ohlcv": true,
+      "reason": "no_cross_signal",
+      "last_date": "17/12/2026",
+      "last_close": 10250.0,
+      "last_volume": 20300.0,
+      "bs": 10888.082342250886,
+      "atr": 294.04117112544253,
+      "atrvalue": 588.0823422508851,
+      "up_condition": false,
+      "down_condition": true,
+      "buy": false,
+      "sell": false,
+      "long": false,
+      "shrt": true,
+      "last_buy_price": 16000.0,
+      "last_sell_price": 15100.0
+    },
+    {
+      "symbol": "DSN",
+      "rows": 625,
       "columns": [
         "TradingDate",
         "Open",
@@ -4281,27 +4353,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 10500.0,
-      "last_volume": 17300.0
-    },
-    {
-      "symbol": "DSN",
-      "rows": 614,
-      "columns": [
-        "TradingDate",
-        "Open",
-        "High",
-        "Low",
-        "Close",
-        "Volume"
-      ],
-      "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "30/11/2026",
-      "last_close": 36800.0,
-      "last_volume": 300.0,
-      "reference_date": "17/12/2026"
+      "last_date": "17/12/2026",
+      "last_close": 36300.0,
+      "last_volume": 600.0
     },
     {
       "symbol": "DST",
@@ -4474,7 +4528,7 @@
     },
     {
       "symbol": "DVP",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -4485,9 +4539,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 74900.0,
-      "last_volume": 6500.0
+      "last_date": "17/12/2026",
+      "last_close": 74400.0,
+      "last_volume": 8400.0
     },
     {
       "symbol": "DVV",
@@ -6061,7 +6115,7 @@
     },
     {
       "symbol": "HII",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -6072,19 +6126,19 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 7250.0,
-      "last_volume": 43000.0,
-      "bs": 7432.610362055264,
-      "atr": 226.45024204222062,
-      "atrvalue": 452.90048408444125,
-      "up_condition": false,
+      "last_date": "17/12/2026",
+      "last_close": 7820.0,
+      "last_volume": 266900.0,
+      "bs": 7126.354708605558,
+      "atr": 251.82264569722122,
+      "atrvalue": 503.64529139444244,
+      "up_condition": true,
       "down_condition": false,
       "buy": false,
       "sell": false,
-      "long": false,
-      "shrt": true,
-      "last_buy_price": 7580.0,
+      "long": true,
+      "shrt": false,
+      "last_buy_price": 7550.0,
       "last_sell_price": 7420.0
     },
     {
@@ -6259,7 +6313,7 @@
     },
     {
       "symbol": "HPA",
-      "rows": 205,
+      "rows": 213,
       "columns": [
         "TradingDate",
         "Open",
@@ -6269,21 +6323,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 23800.0,
-      "last_volume": 29000.0,
-      "bs": 25106.206565272398,
-      "atr": 553.6193922638834,
-      "atrvalue": 1107.2387845277667,
-      "up_condition": false,
-      "down_condition": false,
-      "buy": false,
-      "sell": false,
-      "long": false,
-      "shrt": true,
-      "last_buy_price": 27850.0,
-      "last_sell_price": 25987.44
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 23450.0,
+      "last_volume": 16800.0
     },
     {
       "symbol": "HPG",
@@ -7082,7 +7125,7 @@
     },
     {
       "symbol": "KBC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -7093,12 +7136,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
+      "last_date": "17/12/2026",
       "last_close": 26450.0,
-      "last_volume": 1576100.0,
-      "bs": 25969.948113309078,
-      "atr": 461.7386148659115,
-      "atrvalue": 923.477229731823,
+      "last_volume": 952600.0,
+      "bs": 25733.321893354278,
+      "atr": 480.4700743957378,
+      "atrvalue": 960.9401487914756,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
@@ -7508,7 +7551,7 @@
     },
     {
       "symbol": "KTS",
-      "rows": 493,
+      "rows": 495,
       "columns": [
         "TradingDate",
         "Open",
@@ -7519,13 +7562,13 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 19400.0,
-      "last_volume": 2100.0
+      "last_date": "16/12/2026",
+      "last_close": 20400.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "LAF",
-      "rows": 581,
+      "rows": 588,
       "columns": [
         "TradingDate",
         "Open",
@@ -7535,21 +7578,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
       "last_close": 20000.0,
-      "last_volume": 21200.0,
-      "bs": 18703.717003471847,
-      "atr": 555.5498556549231,
-      "atrvalue": 1111.0997113098463,
-      "up_condition": false,
-      "down_condition": false,
-      "buy": false,
-      "sell": false,
-      "long": true,
-      "shrt": false,
-      "last_buy_price": 20000.0,
-      "last_sell_price": 17700.0
+      "last_volume": 900.0
     },
     {
       "symbol": "LAS",
@@ -8397,7 +8429,7 @@
     },
     {
       "symbol": "MWG",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -8408,12 +8440,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 68700.0,
-      "last_volume": 1947800.0,
+      "last_date": "17/12/2026",
+      "last_close": 69600.0,
+      "last_volume": 1823200.0,
       "bs": 71540.72002322515,
-      "atr": 1441.4889881235226,
-      "atrvalue": 2882.9779762470453,
+      "atr": 1444.048626878201,
+      "atrvalue": 2888.097253756402,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
@@ -11850,7 +11882,7 @@
     },
     {
       "symbol": "SLS",
-      "rows": 616,
+      "rows": 623,
       "columns": [
         "TradingDate",
         "Open",
@@ -11861,8 +11893,8 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 122000.0,
+      "last_date": "17/12/2026",
+      "last_close": 118100.0,
       "last_volume": 700.0
     },
     {
@@ -12715,7 +12747,7 @@
     },
     {
       "symbol": "TDC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -12725,10 +12757,21 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 5850.0,
-      "last_volume": 15100.0
+      "reason": "no_cross_signal",
+      "last_date": "17/12/2026",
+      "last_close": 5810.0,
+      "last_volume": 31100.0,
+      "bs": 6243.107388420482,
+      "atr": 206.53264504647726,
+      "atrvalue": 413.0652900929545,
+      "up_condition": false,
+      "down_condition": false,
+      "buy": false,
+      "sell": false,
+      "long": false,
+      "shrt": true,
+      "last_buy_price": 7740.0,
+      "last_sell_price": 6930.0
     },
     {
       "symbol": "TDG",
@@ -12861,7 +12904,7 @@
     },
     {
       "symbol": "TDW",
-      "rows": 341,
+      "rows": 344,
       "columns": [
         "TradingDate",
         "Open",
@@ -12871,11 +12914,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "03/12/2026",
-      "last_close": 45550.0,
-      "last_volume": 100.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 44000.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "TEG",
@@ -13022,7 +13064,7 @@
     },
     {
       "symbol": "THT",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -13033,12 +13075,12 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
+      "last_date": "17/12/2026",
       "last_close": 7200.0,
-      "last_volume": 213700.0,
+      "last_volume": 29600.0,
       "bs": 7775.333235801979,
-      "atr": 339.69211784597917,
-      "atrvalue": 679.3842356919583,
+      "atr": 259.38036997426144,
+      "atrvalue": 518.7607399485229,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
@@ -13598,7 +13640,7 @@
     },
     {
       "symbol": "TRC",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -13609,19 +13651,19 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 18350.0,
-      "last_volume": 169400.0,
-      "bs": 18784.588072349918,
-      "atr": 603.1323730059661,
-      "atrvalue": 1206.2647460119322,
+      "last_date": "17/12/2026",
+      "last_close": 18950.0,
+      "last_volume": 280300.0,
+      "bs": 17823.5428889755,
+      "atr": 631.3625888940121,
+      "atrvalue": 1262.7251777880242,
       "up_condition": false,
       "down_condition": false,
       "buy": false,
       "sell": false,
-      "long": false,
-      "shrt": true,
-      "last_buy_price": 79200.0,
+      "long": true,
+      "shrt": false,
+      "last_buy_price": 19000.0,
       "last_sell_price": 21750.0
     },
     {
@@ -13851,7 +13893,7 @@
     },
     {
       "symbol": "TVB",
-      "rows": 619,
+      "rows": 627,
       "columns": [
         "TradingDate",
         "Open",
@@ -13861,21 +13903,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 5590.0,
-      "last_volume": 29300.0,
-      "bs": 5948.589071381957,
-      "atr": 346.9220006037205,
-      "atrvalue": 693.844001207441,
-      "up_condition": false,
-      "down_condition": false,
-      "buy": false,
-      "sell": false,
-      "long": false,
-      "shrt": true,
-      "last_buy_price": 7750.0,
-      "last_sell_price": 7650.0
+      "reason": "volume_filter",
+      "last_date": "17/12/2026",
+      "last_close": 5400.0,
+      "last_volume": 6000.0
     },
     {
       "symbol": "TVC",
@@ -13958,7 +13989,7 @@
     },
     {
       "symbol": "TXM",
-      "rows": 576,
+      "rows": 581,
       "columns": [
         "TradingDate",
         "Open",
@@ -13969,9 +14000,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 3500.0,
-      "last_volume": 2300.0
+      "last_date": "17/12/2026",
+      "last_close": 4400.0,
+      "last_volume": 100.0
     },
     {
       "symbol": "TYA",
@@ -14224,7 +14255,7 @@
     },
     {
       "symbol": "VCI",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -14235,14 +14266,14 @@
       ],
       "has_ohlcv": true,
       "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 18200.0,
-      "last_volume": 3588100.0,
-      "bs": 19538.851114075496,
-      "atr": 494.4255570377475,
-      "atrvalue": 988.851114075495,
+      "last_date": "17/12/2026",
+      "last_close": 17450.0,
+      "last_volume": 2679300.0,
+      "bs": 18629.699679370893,
+      "atr": 469.07335160563457,
+      "atrvalue": 938.1467032112691,
       "up_condition": false,
-      "down_condition": true,
+      "down_condition": false,
       "buy": false,
       "sell": false,
       "long": false,
@@ -14562,7 +14593,7 @@
     },
     {
       "symbol": "VHL",
-      "rows": 347,
+      "rows": 349,
       "columns": [
         "TradingDate",
         "Open",
@@ -14572,11 +14603,10 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "stale_quote",
-      "last_date": "03/12/2026",
-      "last_close": 9400.0,
-      "last_volume": 100.0,
-      "reference_date": "17/12/2026"
+      "reason": "volume_filter",
+      "last_date": "16/12/2026",
+      "last_close": 9200.0,
+      "last_volume": 200.0
     },
     {
       "symbol": "VHM",
@@ -15324,7 +15354,7 @@
     },
     {
       "symbol": "VRC",
-      "rows": 612,
+      "rows": 620,
       "columns": [
         "TradingDate",
         "Open",
@@ -15334,20 +15364,20 @@
         "Volume"
       ],
       "has_ohlcv": true,
-      "reason": "no_cross_signal",
-      "last_date": "07/12/2026",
-      "last_close": 7820.0,
-      "last_volume": 140200.0,
-      "bs": 8875.754137735225,
-      "atr": 775.3232018865248,
-      "atrvalue": 1550.6464037730495,
-      "up_condition": false,
+      "reason": "buy_signal",
+      "last_date": "17/12/2026",
+      "last_close": 9370.0,
+      "last_volume": 170400.0,
+      "bs": 8184.649405917104,
+      "atr": 552.6752970414483,
+      "atrvalue": 1105.3505940828966,
+      "up_condition": true,
       "down_condition": false,
-      "buy": false,
+      "buy": true,
       "sell": false,
-      "long": false,
-      "shrt": true,
-      "last_buy_price": 12700.0,
+      "long": true,
+      "shrt": false,
+      "last_buy_price": 9370.0,
       "last_sell_price": 9860.0
     },
     {
@@ -15703,7 +15733,7 @@
     },
     {
       "symbol": "WSS",
-      "rows": 620,
+      "rows": 628,
       "columns": [
         "TradingDate",
         "Open",
@@ -15714,9 +15744,9 @@
       ],
       "has_ohlcv": true,
       "reason": "volume_filter",
-      "last_date": "07/12/2026",
-      "last_close": 5500.0,
-      "last_volume": 3800.0
+      "last_date": "17/12/2026",
+      "last_close": 5700.0,
+      "last_volume": 700.0
     },
     {
       "symbol": "YBM",

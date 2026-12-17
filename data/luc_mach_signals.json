@@ -1,6 +1,6 @@
 {
   "mode": "diep_original",
-  "generated_at": "2026-12-17T15:31:46.378539+07:00",
+  "generated_at": "2026-12-17T22:14:58.565794+07:00",
   "date": "17/12/2026",
   "threshold": 3,
   "min_volume": 20000,
@@ -10,8 +10,8 @@
   "skipped_missing_ohlc": 93,
   "strong_buy": 0,
   "valid_buy": 13,
-  "watch_count": 33,
-  "sell_warning_count": 7,
+  "watch_count": 32,
+  "sell_warning_count": 8,
   "conflict_count": 0,
   "strong": [],
   "valid": [
@@ -119,6 +119,37 @@
       ],
       "last_price": 9500.0,
       "last_volume": 1408100.0
+    },
+    {
+      "symbol": "BVB",
+      "status": "VALID_BUY",
+      "signal_type": "valid",
+      "score": 67,
+      "buy_score": 4,
+      "sell_score": 0,
+      "luc_mach_buy": true,
+      "luc_mach_sell": false,
+      "diep_filter": true,
+      "min_volume": 20000,
+      "threshold": 3,
+      "tplus_buy": true,
+      "tplus_sell": false,
+      "tplus_state": 1,
+      "vudd_buy_periods": [
+        13,
+        20,
+        35
+      ],
+      "vudd_sell_periods": [],
+      "strategies": [
+        "luc_mach_buy",
+        "tplus_buy",
+        "vudd13_buy",
+        "vudd20_buy",
+        "vudd35_buy"
+      ],
+      "last_price": 11200.0,
+      "last_volume": 6270800.0
     },
     {
       "symbol": "IJC",
@@ -242,36 +273,6 @@
       ],
       "last_price": 8160.0,
       "last_volume": 3479200.0
-    },
-    {
-      "symbol": "KBC",
-      "status": "VALID_BUY",
-      "signal_type": "valid",
-      "score": 50,
-      "buy_score": 3,
-      "sell_score": 0,
-      "luc_mach_buy": true,
-      "luc_mach_sell": false,
-      "diep_filter": true,
-      "min_volume": 20000,
-      "threshold": 3,
-      "tplus_buy": false,
-      "tplus_sell": false,
-      "tplus_state": 1,
-      "vudd_buy_periods": [
-        35,
-        55,
-        65
-      ],
-      "vudd_sell_periods": [],
-      "strategies": [
-        "luc_mach_buy",
-        "vudd35_buy",
-        "vudd55_buy",
-        "vudd65_buy"
-      ],
-      "last_price": 26450.0,
-      "last_volume": 1576100.0
     },
     {
       "symbol": "LAS",
@@ -1146,33 +1147,6 @@
       "last_volume": 108300.0
     },
     {
-      "symbol": "TRC",
-      "status": "WATCHLIST",
-      "signal_type": "watch",
-      "score": 33,
-      "buy_score": 2,
-      "sell_score": 0,
-      "luc_mach_buy": false,
-      "luc_mach_sell": false,
-      "diep_filter": true,
-      "min_volume": 20000,
-      "threshold": 3,
-      "tplus_buy": false,
-      "tplus_sell": false,
-      "tplus_state": 1,
-      "vudd_buy_periods": [
-        35,
-        65
-      ],
-      "vudd_sell_periods": [],
-      "strategies": [
-        "vudd35_buy",
-        "vudd65_buy"
-      ],
-      "last_price": 18350.0,
-      "last_volume": 169400.0
-    },
-    {
       "symbol": "VGP",
       "status": "WATCHLIST",
       "signal_type": "watch",
@@ -1463,6 +1437,36 @@
       "last_volume": 1231600.0
     },
     {
+      "symbol": "THT",
+      "status": "SELL_WARNING",
+      "signal_type": "sell_warning",
+      "score": 50,
+      "buy_score": 0,
+      "sell_score": 3,
+      "luc_mach_buy": false,
+      "luc_mach_sell": true,
+      "diep_filter": true,
+      "min_volume": 20000,
+      "threshold": 3,
+      "tplus_buy": false,
+      "tplus_sell": false,
+      "tplus_state": 1,
+      "vudd_buy_periods": [],
+      "vudd_sell_periods": [
+        13,
+        55,
+        65
+      ],
+      "strategies": [
+        "luc_mach_sell",
+        "vudd13_sell",
+        "vudd55_sell",
+        "vudd65_sell"
+      ],
+      "last_price": 7200.0,
+      "last_volume": 29600.0
+    },
+    {
       "symbol": "TTH",
       "status": "SELL_WARNING",
       "signal_type": "sell_warning",
@@ -1631,6 +1635,37 @@
       "last_volume": 1408100.0
     },
     {
+      "symbol": "BVB",
+      "status": "VALID_BUY",
+      "signal_type": "valid",
+      "score": 67,
+      "buy_score": 4,
+      "sell_score": 0,
+      "luc_mach_buy": true,
+      "luc_mach_sell": false,
+      "diep_filter": true,
+      "min_volume": 20000,
+      "threshold": 3,
+      "tplus_buy": true,
+      "tplus_sell": false,
+      "tplus_state": 1,
+      "vudd_buy_periods": [
+        13,
+        20,
+        35
+      ],
+      "vudd_sell_periods": [],
+      "strategies": [
+        "luc_mach_buy",
+        "tplus_buy",
+        "vudd13_buy",
+        "vudd20_buy",
+        "vudd35_buy"
+      ],
+      "last_price": 11200.0,
+      "last_volume": 6270800.0
+    },
+    {
       "symbol": "IJC",
       "status": "VALID_BUY",
       "signal_type": "valid",
@@ -1752,36 +1787,6 @@
       ],
       "last_price": 8160.0,
       "last_volume": 3479200.0
-    },
-    {
-      "symbol": "KBC",
-      "status": "VALID_BUY",
-      "signal_type": "valid",
-      "score": 50,
-      "buy_score": 3,
-      "sell_score": 0,
-      "luc_mach_buy": true,
-      "luc_mach_sell": false,
-      "diep_filter": true,
-      "min_volume": 20000,
-      "threshold": 3,
-      "tplus_buy": false,
-      "tplus_sell": false,
-      "tplus_state": 1,
-      "vudd_buy_periods": [
-        35,
-        55,
-        65
-      ],
-      "vudd_sell_periods": [],
-      "strategies": [
-        "luc_mach_buy",
-        "vudd35_buy",
-        "vudd55_buy",
-        "vudd65_buy"
-      ],
-      "last_price": 26450.0,
-      "last_volume": 1576100.0
     },
     {
       "symbol": "LAS",
@@ -2654,33 +2659,6 @@
       "last_volume": 108300.0
     },
     {
-      "symbol": "TRC",
-      "status": "WATCHLIST",
-      "signal_type": "watch",
-      "score": 33,
-      "buy_score": 2,
-      "sell_score": 0,
-      "luc_mach_buy": false,
-      "luc_mach_sell": false,
-      "diep_filter": true,
-      "min_volume": 20000,
-      "threshold": 3,
-      "tplus_buy": false,
-      "tplus_sell": false,
-      "tplus_state": 1,
-      "vudd_buy_periods": [
-        35,
-        65
-      ],
-      "vudd_sell_periods": [],
-      "strategies": [
-        "vudd35_buy",
-        "vudd65_buy"
-      ],
-      "last_price": 18350.0,
-      "last_volume": 169400.0
-    },
-    {
       "symbol": "VGP",
       "status": "WATCHLIST",
       "signal_type": "watch",
@@ -2967,6 +2945,36 @@
       ],
       "last_price": 21400.0,
       "last_volume": 1231600.0
+    },
+    {
+      "symbol": "THT",
+      "status": "SELL_WARNING",
+      "signal_type": "sell_warning",
+      "score": 50,
+      "buy_score": 0,
+      "sell_score": 3,
+      "luc_mach_buy": false,
+      "luc_mach_sell": true,
+      "diep_filter": true,
+      "min_volume": 20000,
+      "threshold": 3,
+      "tplus_buy": false,
+      "tplus_sell": false,
+      "tplus_state": 1,
+      "vudd_buy_periods": [],
+      "vudd_sell_periods": [
+        13,
+        55,
+        65
+      ],
+      "strategies": [
+        "luc_mach_sell",
+        "vudd13_sell",
+        "vudd55_sell",
+        "vudd65_sell"
+      ],
+      "last_price": 7200.0,
+      "last_volume": 29600.0
     },
     {
       "symbol": "TTH",
