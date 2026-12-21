@@ -1,40 +1,51 @@
 {
-  "generated_at": "2026-12-19T16:35:42.159798+07:00",
-  "date": "18/12/2026",
+  "generated_at": "2026-12-21T15:57:00.499932+07:00",
+  "date": "21/12/2026",
   "regime": {
-    "score": 36.8,
-    "label": "Trung lập",
-    "tone": "neutral",
+    "score": 18.3,
+    "label": "Risk-Off",
+    "tone": "risk_off",
     "components": {
       "ad_ratio": {
-        "value": 0.6,
-        "points": 18.0
+        "value": 0.22,
+        "points": 10.0
       },
       "pct_above_ma20": {
-        "value": 30.6,
-        "points": 50.6
+        "value": 21.2,
+        "points": 32.4
       },
       "pct_above_ma50": {
-        "value": 18.8,
-        "points": 27.6
+        "value": 13.8,
+        "points": 17.6
       },
       "index_position": {
-        "value": null,
-        "points": 50.0
+        "value": {
+          "close": 1618.66,
+          "ma20": 1658.51,
+          "above_ma20": false,
+          "ma50": 1699.85,
+          "above_ma50": false,
+          "ma200": 1768.23,
+          "above_ma200": false,
+          "rsi": 32.6,
+          "macd_hist": -0.75,
+          "macd_up": false
+        },
+        "points": 2.0
       },
       "rsi_pulse": {
         "value": {
-          "under_30": 17,
-          "over_70": 4,
-          "over_50": 32,
+          "under_30": 32,
+          "over_70": 2,
+          "over_50": 22,
           "total": 160,
           "period": 14
         },
-        "points": 45.1
+        "points": 38.8
       },
       "volume_ud": {
-        "value": 0.464,
-        "points": 19.0
+        "value": 0.159,
+        "points": 15.0
       }
     },
     "weights": {
@@ -47,58 +58,44 @@
     }
   },
   "divergence": {
-    "state": "none",
-    "note": "Chưa đủ dữ liệu lịch sử.",
+    "state": "bullish",
+    "note": "Giá ở vùng đáy nhưng độ rộng đã cải thiện sớm — dấu hiệu tích lũy, có thể đảo chiều tăng.",
     "detail": {
-      "available_sessions": 0
+      "sessions": 21,
+      "last_close": 1618.66,
+      "price_high": 1746.9,
+      "price_low": 1618.66,
+      "last_pct_above_ma20": 21.2,
+      "pct_high": 48.2,
+      "pct_low": 8.1
     }
   },
   "breadth_momentum": {
     "available": true,
-    "oscillator": -1.99,
-    "signal": -3.73,
-    "histogram": 1.74,
+    "oscillator": -4.31,
+    "signal": -4.92,
+    "histogram": 0.61,
     "extreme": "none",
-    "last_pct_above_ma20": 31.0
+    "last_pct_above_ma20": 21.2
   },
   "zweig_breadth_thrust": {
     "available": true,
     "current_observation_available": true,
-    "state": "forming",
-    "date": "18/12/2026",
-    "ratio": 0.380952,
-    "ema10": 0.458258,
-    "armed_date": "08/12/2026",
+    "state": "armed",
+    "date": "21/12/2026",
+    "ratio": 0.180952,
+    "ema10": 0.370593,
+    "armed_date": "21/12/2026",
     "confirmed_date": null,
-    "sessions_since_armed": 8,
-    "sessions_remaining": 2,
-    "progress_pct": 27.1,
+    "sessions_since_armed": 0,
+    "sessions_remaining": 10,
+    "progress_pct": 0.0,
     "window_sessions": 10,
     "thresholds": {
       "lower": 0.4,
       "upper": 0.615
     },
     "events": [
-      {
-        "date": "14/06/2017",
-        "kind": "armed",
-        "ema10": 0.0
-      },
-      {
-        "date": "07/02/2025",
-        "kind": "expired",
-        "ema10": 0.524018
-      },
-      {
-        "date": "31/03/2025",
-        "kind": "armed",
-        "ema10": 0.388287
-      },
-      {
-        "date": "24/04/2025",
-        "kind": "expired",
-        "ema10": 0.514153
-      },
       {
         "date": "20/10/2025",
         "kind": "armed",
@@ -162,33 +159,78 @@
       {
         "date": "11/09/2026",
         "kind": "armed",
-        "ema10": 0.366536
+        "ema10": 0.370757
       },
       {
         "date": "29/09/2026",
         "kind": "expired",
-        "ema10": 0.414029
+        "ema10": 0.414409
       },
       {
         "date": "02/10/2026",
         "kind": "armed",
-        "ema10": 0.388343
+        "ema10": 0.388551
       },
       {
-        "date": "19/10/2026",
+        "date": "29/10/2026",
         "kind": "expired",
-        "ema10": 0.473752
+        "ema10": 0.427954
       },
       {
         "date": "30/10/2026",
         "kind": "armed",
-        "ema10": 0.390779
+        "ema10": 0.389188
+      },
+      {
+        "date": "17/11/2026",
+        "kind": "expired",
+        "ema10": 0.404246
+      },
+      {
+        "date": "18/11/2026",
+        "kind": "armed",
+        "ema10": 0.364561
+      },
+      {
+        "date": "21/12/2026",
+        "kind": "expired",
+        "ema10": 0.370593
+      },
+      {
+        "date": "21/12/2026",
+        "kind": "armed",
+        "ema10": 0.370593
       }
     ],
     "market": "HOSE",
     "ema_period": 10,
     "formula": "EMA10[Advances/(Advances+Declines)]",
-    "valid_sessions": 2361
+    "valid_sessions": 369
   },
-  "index": {}
+  "index": {
+    "VNI": {
+      "close": 1618.66,
+      "ma20": 1658.51,
+      "above_ma20": false,
+      "ma50": 1699.85,
+      "above_ma50": false,
+      "ma200": 1768.23,
+      "above_ma200": false,
+      "rsi": 32.6,
+      "macd_hist": -0.75,
+      "macd_up": false
+    },
+    "HNXINDEX": {
+      "close": 238.68,
+      "ma20": 228.79,
+      "above_ma20": true,
+      "ma50": 244.99,
+      "above_ma50": false,
+      "ma200": 267.76,
+      "above_ma200": false,
+      "rsi": 55.1,
+      "macd_hist": 2.66,
+      "macd_up": true
+    }
+  }
 }
